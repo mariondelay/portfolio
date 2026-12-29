@@ -1,0 +1,13 @@
+/* ------------------------------------------------------------------
+   LES COULEURS DU SITE
+   Tout le site utilise ces 6 valeurs, logo compris.
+   Change une valeur ici : elle change partout.
+   ------------------------------------------------------------------ */
+:root {
+  --fond: #FFFFFF;              /* le fond des pages */
+  --texte: #2B2D42;             /* les textes, les titres et le MD du logo */
+  --empreinte: #5C6B8A;         /* l'empreinte, les liens, les détails */
+  --fond-doux: #EDF2F4;         /* le fond des sections claires */
+  --fonce: #2B2D42;             /* le fond des sections foncées */
+  --empreinte-claire: #A9B6CC;  /* l'empreinte sur fond foncé */
+}
