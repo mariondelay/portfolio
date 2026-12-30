@@ -1,0 +1,143 @@
+<!DOCTYPE html> 
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Italie</title>
+    <link rel="stylesheet" href="style.css">
+     <!-- Favicon -->
+    <link rel="icon" href="img/flag.svg" type="image/svg+xml">
+
+</head>
+<body>
+    <!-- SECTION : Accueil -->
+    <section id="accueil">
+        <header>
+            <!-- Logo -->
+            <a href="#accueil"><img src="img/flag.svg" alt="Drapeau de l'Italie" ></a>
+            <div id="burger-icon">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <!-- Menu de navigation -->
+            <nav>
+                <a href="#culture">Culture</a>
+                <a href="#monuments">Monuments</a>
+                <a href="#cuisine">Cuisine</a>
+                <a href="#quiz-container">Quiz</a>
+            </nav>
+        </header>
+        <div id="TITRE"><!-- Titre principal -->
+        <h1 id="ITALIE">ITALIE</h1>
+        </div>
+        
+
+    </section>
+
+    <!-- SECTION : Informations principales -->
+    <div class="informations">
+
+        <!-- SECTION : Culture -->
+        <section id="culture">
+            <h2>Un Voyage à travers la Culture Italienne</h2>
+            <p>L'Italie est un véritable centre culturel, connu pour ses contributions majeures à l'art, la musique et les traditions. Des œuvres de la Renaissance comme celles de Michel-Ange, Léonard de Vinci et Botticelli ont façonné l'histoire de l'art occidental. Le théâtre, l'opéra et le cinéma italien sont également réputés dans le monde entier. L'Italie incarne la beauté, la famille et l'artisanat, créant une identité culturelle unique.</p>
+            <!-- Galerie de photos -->
+            <div class="photos-wrap">
+                <div id="gallery">
+                    <img src="img/culture-1.jpg" alt="Vue d'une ville italienne">
+                    <img src="img/culture-2.jpg" alt="Masque de théâtre">
+                    <img src="img/culture-3.jpg" alt="Montagnes">
+                    <img src="img/culture-4.jpg" alt="Italiens">
+                </div>
+                <!-- Image zoomée -->
+                <img id="zoomed" src="img/culture-1.jpg" alt="Ville">
+            </div>
+        </section>
+
+        <!-- SECTION : Monuments -->
+        <section id="monuments">
+            <h2>Les Monuments Incontournables de l’Italie</h2>
+            <p>L’Italie regorge de monuments emblématiques. Découvrez-en quelques-uns ci-dessous !</p>
+
+            <!-- Liste des monuments -->
+            <div id="monuments-wrap">
+                <!-- Monument : Colisée -->
+                <article id="colisée">
+                    <img src="img/colisee.jpg" alt="Colisée">
+                    <h3>Colisée</h3>
+                    <div class="bouton-etendre">En savoir plus...</div>
+                    <div class="extension cachee">
+                        <p>
+                            Le <span>Colisée</span>, construit en 80 après J.-C., est un amphithéâtre colossal situé à Rome. Il a été utilisé pour des <span>combats de gladiateurs</span> et d'autres spectacles qui attiraient les citoyens de l'Empire romain. Ce monument reste un <span>symbole incontournable de la grandeur de Rome</span> et témoigne de l'ingéniosité des ingénieurs romains.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Monument : Tour de Pise -->
+                <article id="pise">
+                    <img src="img/pise.jpg" alt="Tour de Pise">
+                    <h3>Tour de Pise</h3>
+                    <div class="bouton-etendre">En savoir plus...</div>
+                    <div class="extension cachee">
+                        <p>
+                            La <span>Tour de Pise</span> est l'un des monuments les plus célèbres de l'Italie, construite entre le XIIe et le XIVe siècle. Sa fameuse <span>inclinaison</span> est causée par un sol instable sous ses fondations. Malgré cela, elle reste un <span>chef-d'œuvre d'architecture</span> et un incontournable pour les millions de touristes qui viennent chaque année pour la voir.
+                        </p>
+                    </div>
+                </article>
+                
+                <!-- Monument : Canaux de Venise -->
+                <article id="canaux">
+                    <img src="img/canal-venise.jpg" alt="Vue des canaux de Venise">
+                    <h3>Canaux de Venise</h3>
+                    <div class="bouton-etendre">En savoir plus...</div>
+                    <div class="extension cachee">
+                        <p>
+                            Les <span>canaux de Venise</span>, avec le <span>Grand Canal</span> comme artère principale, créent une expérience unique de navigation dans cette ville construite sur l'eau. Les <span>gondoles</span>, symboles de Venise, ainsi que les <span>vaporetto</span>, qui sont des bateaux-bus, permettent de découvrir les merveilles de cette cité magique d'une manière pittoresque.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECTION : Cuisine -->
+        <section id="cuisine">
+            <h2>L’Art de la Cuisine Italienne</h2>
+            <p>La cuisine italienne est célèbre pour ses saveurs authentiques et simples. Des plats comme la pizza napolitaine et les pâtes à la sauce tomate fraîche illustrent parfaitement l'amour des Italiens pour les ingrédients locaux et de qualité. Chaque région offre des spécialités uniques, du risotto du Nord aux fruits de mer de la côte amalfitaine, sans oublier les célèbres gelati pour le dessert.</p>
+
+            <!-- Bouton pour afficher un fait amusant -->
+            <button id="funFactButton">Fun facts</button>
+            <div id="funFact"></div>
+        </section>
+
+    </div>
+
+    <!-- SECTION : Quiz -->
+    <section id="quiz-container">
+        <h1>Quiz</h1>
+        <div id="start-container">
+            <button id="start-button">Démarrer le Quiz</button>
+        </div>
+        <div id="quiz-content" style="display: none;">
+            <div id="timer">Temps restant : 20s</div>
+            <div id="question-container">
+                <h2 id="question-text">.</h2>
+                <ul id="options"></ul>
+            </div>
+            <button id="next-button">Suivant</button>
+        </div>
+    </section>
+
+    <!-- SECTION : Footer -->
+    <footer id="site-footer">
+        <p>Créé par Marion Delay</p>
+        <p>ICT 288</p>
+        <p>Informatique</p>
+        <p>&copy; 2024 - Tous droits réservés</p>
+    </footer>
+
+    <!-- Inclusion du script JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
